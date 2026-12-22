@@ -1,0 +1,30 @@
+<svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="logo-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3db8a8" />
+      <stop offset="100%" stop-color="#4a90d9" />
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2" />
+      <feOffset dx="1" dy="2" result="offsetblur" />
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.2" />
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Main Circle Background -->
+  <circle cx="50" cy="50" r="45" fill="white" filter="url(#shadow)" />
+  
+  <!-- Stylized B and Tools Concept -->
+  <path d="M35 30V70C35 70 55 70 60 60C65 50 50 50 50 50C50 50 65 50 60 40C55 30 35 30 35 30Z" stroke="url(#logo-grad)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+  
+  <!-- Sparkle/AI Element -->
+  <path d="M65 25L68 31L74 34L68 37L65 43L62 37L56 34L62 31L65 25Z" fill="#3db8a8">
+    <animate attributeName="opacity" values="0.5;1;0.5" dur="3s" repeatCount="indefinite" />
+  </path>
+</svg>

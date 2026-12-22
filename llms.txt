@@ -1,0 +1,33 @@
+# BWM Tools
+
+> Free, fast, privacy-first online utilities running 100% inside the user's browser — zero server uploads, zero authentication, zero tracking bloat.
+
+Site: https://tools.buildwithmobile.in
+Sitemap: https://tools.buildwithmobile.in/sitemap.xml
+Ads verification: /ads.txt (pub-1319260926586136)
+
+## Main Pages
+- / — Homepage & quick tool launcher
+- /tools — Full searchable directory of 45 browser-side utilities
+- /guides — Practical guides on privacy, image optimization, PDF workflows, and security
+- /sitemap — Complete HTML sitemap index
+- /about — Mission & zero-upload architecture overview
+- /contact — Direct email contact
+- /privacy-policy — Privacy & Google AdSense cookie disclosure
+- /cookie-policy — Essential storage & advertising cookie details
+- /terms — Terms of Service
+- /disclaimer — Calculator accuracy & backup disclaimers
+
+## Category Hub Pages
+- /tools/category/pdf — PDF & Document Tools (11 tools)
+- /tools/category/image — Image & Media Tools (10 tools)
+- /tools/category/dev — Developer & Security Tools (8 tools)
+- /tools/category/text — Text, SEO & Creator Tools (9 tools)
+- /tools/category/utility — Calculators & Business Tools (7 tools)
+
+## Tool Pages
+- PDF & Document Tools (11): merge-pdf, pdf-compressor, pdf-split, pdf-crop, pdf-to-image, photo-to-pdf, pdf-editor, handwriting, resume-maker, doc-converter, zip-creator
+- Image & Media Tools (10): image-compressor, image-resizer, img-converter, bg-remover, passport-photo, video-to-image, audio-extractor, color-picker, image-to-base64, qr-code-generator
+- Developer & Security Tools (8): json-formatter, base64-encode-decode, url-encode-decode, hash-generator, regex-tester, password-generator, css-generator, private-message
+- Text, SEO & Creator Tools (9): word-counter, case-converter, slug-generator, lorem-ipsum-generator, text-repeater, youtube-thumbnail, creator-seo-kit, subtitle-editor, meta-tag-generator
+- Calculators & Business Tools (7): emi-calculator, age-calculator, unit-converter, tax-discount-calculator, savings-calculator, health-calculator, invoice-maker
